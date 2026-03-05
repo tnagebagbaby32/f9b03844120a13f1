@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=1280x720
+https://raw.githubusercontent.com/tnagebagbaby32/f9b03844120a13f1/refs/heads/master/720p/github_playlist_720p.m3u8?_cb=1772743037
+#EXT-X-STREAM-INF:BANDWIDTH=700000,RESOLUTION=848x480
+https://raw.githubusercontent.com/tnagebagbaby32/f9b03844120a13f1/refs/heads/master/480p/github_playlist_480p.m3u8?_cb=1772743037
